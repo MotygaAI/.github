@@ -2,7 +2,7 @@
 
 <img src="https://motyga.com/site/logo.png" width="96" alt="Motyga logo" />
 
-# 🪏 MotygaAI
+# 🌱 MotygaAI
 
 **One tool. All of AI.**
 
@@ -31,7 +31,7 @@ Leading models live in one place — **GPT, Claude, Gemini** — alongside **ima
 | **Telegram bot** | Motyga in your pocket — [@MotygaAIBot](https://t.me/MotygaAIBot). |
 | **Motyga Code** | An AI coding agent inside your editor. |
 
-> 🪏 *Бери мотыгу. Возделывай идеи.* — Take up the hoe. Cultivate your ideas.
+> 🌱 *Бери мотыгу. Возделывай идеи.* — Take up the hoe. Cultivate your ideas.
 
 The hosted Motyga platform — the web/API backend and shared core, the Telegram bot, the landing site, and a Telegram Mini App — is proprietary. The parts that live *with* you — your editor and your agent recipes — are open source under **Apache-2.0**. Those are the two repos below.
 
@@ -46,7 +46,7 @@ MotygaAI runs **two public, Apache-2.0 repositories** open to outside contributo
 | [**motyga-code**](https://github.com/MotygaAI/motyga-code) | AI coding agent for VS Code — plans, edits files, and runs commands with human-in-the-loop approval. Plan/Act modes; any model (Motyga or BYOK); extensible via MCP. | Find an Issue, then send a focused PR | Apache-2.0 |
 | [**motyga-skills**](https://github.com/MotygaAI/motyga-skills) | Curated, model-agnostic **skills** — reusable agent recipes for Motyga agents and Motyga Code. One skill = one folder. | Ship a skill: `skill.yaml` + `SKILL.md` | Apache-2.0 |
 
-> **🪏 New here? Start with [motyga-skills](https://github.com/MotygaAI/motyga-skills).**
+> **🌱 New here? Start with [motyga-skills](https://github.com/MotygaAI/motyga-skills).**
 > A skill is just `skills/<skill-id>/` with a `skill.yaml` manifest and a `SKILL.md` recipe (plus optional `examples/`). No build step, no toolchain — write the playbook, open a PR. Categories: `coding` · `research` · `content` · `data` · `creative` · `security`.
 
 ### Steps
@@ -90,7 +90,7 @@ Questions, feedback, or partnership ideas? → **[info@motyga.com](mailto:info@m
 
 [Сайт](https://motyga.com) · [Telegram](https://t.me/MotygaAIBot) · [Motyga Code](https://github.com/MotygaAI/motyga-code) · [Skills](https://github.com/MotygaAI/motyga-skills) · [Как помочь](#как-внести-вклад)
 
-> 🪏 *Бери мотыгу. Возделывай идеи.*
+> 🌱 *Бери мотыгу. Возделывай идеи.*
 
 </div>
 
@@ -111,7 +111,7 @@ Questions, feedback, or partnership ideas? → **[info@motyga.com](mailto:info@m
 | [**motyga-code**](https://github.com/MotygaAI/motyga-code) | Расширение для VS Code: ИИ-агент, который планирует, правит файлы по всему проекту и запускает команды — с подтверждением человеком на каждое изменение файла и каждую команду. Режимы Plan/Act, любая модель (Motyga или свой ключ, BYOK), расширяется через MCP. | Создайте/найдите Issue, затем сфокусированный PR | Apache-2.0 |
 | [**motyga-skills**](https://github.com/MotygaAI/motyga-skills) | Открытые **skills** — переиспользуемые, модель-независимые рецепты для агентов Motyga и Motyga Code. Один skill = одна папка. | **Добавьте skill** — одна папка: `skill.yaml` + `SKILL.md` | Apache-2.0 |
 
-> **🪏 Проще всего начать — с [motyga-skills](https://github.com/MotygaAI/motyga-skills).**
+> **🌱 Проще всего начать — с [motyga-skills](https://github.com/MotygaAI/motyga-skills).**
 > Skill — это просто `skills/<skill-id>/` с манифестом `skill.yaml` и рецептом `SKILL.md` (+ опционально `examples/`). Ни сборки, ни тулчейна. Категории: `coding` · `research` · `content` · `data` · `creative` · `security`.
 
 ### Как внести вклад
@@ -137,6 +137,6 @@ Questions, feedback, or partnership ideas? → **[info@motyga.com](mailto:info@m
 
 **Apache-2.0** · `motyga-code` is a fork of [Cline](https://github.com/cline/cline) (Apache-2.0); upstream attribution kept in [NOTICE](https://github.com/MotygaAI/motyga-code/blob/master/NOTICE).
 
-Made with 🪏 by MotygaAI · [info@motyga.com](mailto:info@motyga.com)
+Made with 🌱 by MotygaAI · [info@motyga.com](mailto:info@motyga.com)
 
 </div>
